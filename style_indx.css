@@ -1,0 +1,390 @@
+/* =====================================================================
+   RESETARE DE BAZĂ
+   ===================================================================== */
+* {
+    margin: 0; /* Elimină spațiul exterior implicit al elementelor */
+    padding: 0; /* Elimină spațiul interior implicit al elementelor */
+    box-sizing: border-box; /* Include padding-ul și border-ul în lățimea/înălțimea totală */
+}
+
+/* =====================================================================
+   CORPUL PAGINII (BODY) + BACKGROUND FIX
+   ===================================================================== */
+body {
+    font-family: Arial, Helvetica, sans-serif; /* Setează fontul paginii */
+    color: #ffffff; /* Setează culoarea implicită a textului la alb */
+    padding: 30px 15px; /* Adaugă spațiu sus/jos și pe laterale */
+    min-height: 100vh; /* Asigură o înălțime minimă cât fereastra browserului */
+
+    /* PLACEHOLDER BACKGROUND: Înlocuiește "background.jpg" cu numele imaginii tale de fundal */
+    background-image: url("../Specificatii tehnica militara suedeza WT/imagini/background_image.jpg");
+    background-color: #1e1e1e; /* Culoare de rezervă dacă imaginea nu este găsită */
+    background-size: cover; /* Întinde imaginea să acopere tot ecranul fără deformare */
+    background-position: center center; /* Centrează imaginea pe mijloc */
+    background-repeat: no-repeat; /* Nu repetă imaginea */
+    background-attachment: fixed; /* Blochează imaginea pe loc când derulezi în sus și în jos */
+}
+
+/* =====================================================================
+   1. HEADER - Chenarul gri deschis de sus cu Logo și Titlu
+   Click pe el readuce utilizatorul pe pagina principală (index.html)
+   ===================================================================== */
+.header-container {
+    max-width: 720px; /* Limitează lățimea maximă a chenarului din header */
+    margin: 0 auto 25px auto; /* Centrează header-ul pe orizontală și lasă 25px spațiu jos */
+    background-color: #d9d9d9; /* Culoarea gri deschis a chenarului */
+    border-radius: 12px; /* Rotunjește colțurile header-ului */
+    padding: 14px 28px; /* Spațiul interior din jurul logo-ului și titlului */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); /* Adaugă umbră sub chenar */
+    transition: background-color 0.2s ease; /* Tranziție lină la trecerea cu mouse-ul */
+}
+
+.header-container:hover {
+    background-color: #c7c7c7; /* Închide ușor culoarea chenarului la hover */
+}
+
+.logo-link {
+    display: flex; /* Așază logo-ul și titlul unul lângă altul pe orizontală */
+    align-items: center; /* Centrează logo-ul și textul pe verticală */
+    gap: 20px; /* Distanța dintre logo și text */
+    text-decoration: none; /* Elimină sublinierea link-ului */
+    color: #111111; /* Culoarea închisă a textului din header */
+}
+
+.logo-img {
+    width: 72px; /* Lățimea imaginii de logo */
+    height: auto; /* Păstrează proporția naturală a imaginii */
+    display: block; /* Elimină spațiul gol de sub imagine */
+}
+
+.titlu-site h1 {
+    font-size: 26px; /* Mărimea fontului pentru primul rând al titlului */
+    font-weight: normal; /* Grosime normală a fontului */
+    letter-spacing: 0.5px; /* Spațiere fină între litere */
+}
+
+.titlu-site span {
+    display: block; /* Afișează "WAR THUNDER" pe rând nou */
+    font-size: 26px; /* Aceeași mărime ca titlul de deasupra */
+    margin-top: 2px; /* Mic spațiu între cele două rânduri */
+}
+
+/* =====================================================================
+   2. DREPTUNGHIUL MARE GRI ÎNCHIS (Se mișcă la scroll peste background)
+   ===================================================================== */
+.main-box {
+    max-width: 850px; /* Lățimea maximă a blocului principal */
+    margin: 0 auto 20px auto; /* Centrează blocul pe orizontală și lasă 20px spațiu jos */
+    background-color: #2b2d30; /* Culoarea gri închis a dreptunghiului principal */
+    border-radius: 4px; /* Colțuri ușor rotunjite */
+    padding: 25px 35px 40px 35px; /* Spațiul interior (sus, dreapta, jos, stânga) */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6); /* Umbră în jurul blocului principal */
+}
+
+/* =====================================================================
+   MENIUL DE NAVIGARE (Folosit doar pe pagina principală index.html)
+   ===================================================================== */
+.nav-box {
+    background-color: #d9d9d9; /* Fundalul gri deschis al zonei de navigare */
+    border-radius: 10px; /* Colțurile rotunjite ale chenarului de navigare */
+    padding: 18px 40px; /* Spațiul interior al chenarului de navigare */
+    margin-bottom: 28px; /* Spațiul dintre meniu și subtitlul de mai jos */
+    display: grid; /* Grilă simetrică pe 3 coloane */
+    grid-template-columns: repeat(3, 1fr); /* 3 coloane egale: stânga, mijloc, dreapta */
+    gap: 12px 25px; /* 12px spațiu între rânduri, 25px între coloane */
+    justify-items: center; /* Centrează fiecare buton în celula lui */
+    align-items: center; /* Aliniază vertical butoanele */
+}
+
+.btn-sus {
+    grid-column: 2; /* Coloana din mijloc, rândul 1 */
+}
+
+.btn-stanga {
+    grid-column: 1; /* Coloana din stânga, rândul 2 */
+}
+
+.btn-mijloc {
+    grid-column: 2; /* Coloana din mijloc, rândul 2 */
+}
+
+.btn-dreapta {
+    grid-column: 3; /* Coloana din dreapta, rândul 2 */
+}
+
+.btn-jos {
+    grid-column: 2; /* Coloana din mijloc, rândul 3 */
+}
+
+.nav-btn {
+    background-color: #36393f; /* Culoarea gri închis a butonului în stare normală */
+    color: #ffffff; /* Culoarea albă a textului din buton */
+    text-decoration: none; /* Elimină sublinierea link-ului */
+    padding: 8px 16px; /* Spațiul interior al butonului */
+    border-radius: 8px; /* Colțurile rotunjite ale butonului */
+    font-size: 13px; /* Mărimea textului din buton */
+    width: 165px; /* Lățime identică pentru toate butoanele */
+    text-align: center; /* Centrează textul în interiorul butonului */
+    transition: background-color 0.2s ease; /* Tranziție lină la schimbarea culorii */
+}
+
+.nav-btn:hover {
+    background-color: #16171a; /* Butonul devine mai întunecat la hover */
+}
+
+/* =====================================================================
+   STILURI PENTRU PAGINA PRINCIPALĂ (index.html)
+   ===================================================================== */
+.subtitlu-sectiune {
+    font-size: 24px; /* Mărimea fontului pentru subtitlu */
+    font-weight: bold; /* Îngroașă textul subtitlului */
+    margin-bottom: 24px; /* Spațiul de sub subtitlu */
+    padding-left: 10px; /* Aliniază subtitlul cu grila de dedesubt */
+}
+
+.continut-grid {
+    display: flex; /* Așază cele două coloane una lângă alta */
+    justify-content: space-between; /* Distribuie spațiul între coloane */
+    gap: 35px; /* Distanța dintre cele două coloane */
+    padding: 0 10px; /* Spațiere laterală în interiorul secțiunii */
+}
+
+.coloana-stanga,
+.coloana-dreapta {
+    flex: 1; /* Împarte lățimea în două coloane egale */
+    display: flex; /* Activează flexbox pe fiecare coloană */
+    flex-direction: column; /* Așază elementele unul sub altul */
+    align-items: center; /* Centrează elementele pe orizontală */
+}
+
+.rama-imagine {
+    background-color: #d9d9d9; /* Culoarea gri deschis a ramei din jurul pozei */
+    padding: 12px; /* Grosimea ramei */
+    border-radius: 10px; /* Colțurile rotunjite ale ramei */
+    width: 100%; /* Ocupă lățimea coloanei */
+    max-width: 345px; /* Limitează lățimea maximă a ramei */
+}
+
+.poza-tanc {
+    width: 100%; /* Întinde imaginea pe lățimea interioară a ramei */
+    height: 195px; /* Înălțimea fixă a imaginii */
+    object-fit: cover; /* Încadrează imaginea fără deformări */
+    display: block; /* Elimină spațiul gol de sub imagine */
+    border-radius: 6px; /* Colțurile rotunjite ale imaginii */
+    background-color: #2b2d30; /* Fundal închis vizibil cât timp poza este placeholder */
+}
+
+.atentie-box {
+    text-align: center; /* Centrează textul din blocul de avertizare */
+    margin-top: 32px; /* Spațiul de deasupra blocului ! ATENȚIE ! */
+    line-height: 1.5; /* Distanța dintre rândurile de text */
+    font-size: 14px; /* Mărimea fontului */
+}
+
+.atentie-box h3 {
+    font-size: 16px; /* Mărimea titlului ! ATENȚIE ! */
+    margin-bottom: 12px; /* Spațiul dintre titlu și paragraf */
+    letter-spacing: 0.5px; /* Spațiere ușoară între litere */
+}
+
+.atentie-box a {
+    color: #ffffff; /* Culoarea link-ului către wiki */
+    text-decoration: underline; /* Subliniază link-ul */
+}
+
+.atentie-box a:hover {
+    color: #c2c2c2; /* Schimbă ușor culoarea link-ului la hover */
+}
+
+.text-descriere {
+    text-align: center; /* Centrează textul descriptiv */
+    font-size: 15px; /* Mărimea fontului pentru descriere */
+    line-height: 1.5; /* Distanța dintre rândurile descrierii */
+    margin-top: 8px; /* Spațiu mic deasupra descrierii */
+    margin-bottom: 32px; /* Spațiul dintre descriere și poza de jos */
+    max-width: 350px; /* Limitează lățimea rândurilor de text */
+}
+
+/* =====================================================================
+   STILURI PENTRU PAGINILE INFORMATIVE (interbelica.html, ww2.html etc.)
+   Exact după designul din Figma (PAGINA_EXEMPLU)
+   ===================================================================== */
+
+/* Chenarul gri deschis de sus cu numele perioadei (> WW2 <) */
+.banner-perioada {
+    background-color: #d9d9d9; /* Fundal gri deschis */
+    color: #111111; /* Text închis la culoare */
+    text-align: center; /* Centrează textul pe orizontală */
+    padding: 18px 20px; /* Spațiul interior al chenarului */
+    border-radius: 6px; /* Colțuri ușor rotunjite */
+    margin-bottom: 35px; /* Spațiul dintre banner și primul tanc */
+}
+
+.banner-perioada h2 {
+    font-size: 22px; /* Mărimea titlului perioadei */
+    font-weight: bold; /* Text îngroșat */
+    letter-spacing: 0.8px; /* Spațiere între litere */
+}
+
+/* Blocul individual pentru fiecare tanc */
+.card-tanc {
+    display: flex; /* Activează flexbox */
+    flex-direction: column; /* Așază elementele tancului unul sub altul */
+    align-items: center; /* Centrează tot conținutul tancului pe mijloc */
+    padding-bottom: 45px; /* Spațiu interior jos */
+    margin-bottom: 45px; /* Spațiu exterior între tancuri */
+    border-bottom: 2px solid #44474c; /* Linie discretă de separare între tancuri */
+}
+
+/* Elimină linia de separare de sub ultimul tanc */
+.card-tanc:last-child {
+    border-bottom: none; /* Fără bordură jos */
+    margin-bottom: 0; /* Fără spațiu suplimentar jos */
+    padding-bottom: 10px; /* Spațiu redus jos */
+}
+
+/* Numele tancului (>TANK NAME<) */
+.nume-tanc {
+    font-size: 22px; /* Mărimea titlului tancului */
+    font-weight: bold; /* Text îngroșat */
+    margin-bottom: 22px; /* Spațiul dintre nume și rama imaginii */
+    text-align: center; /* Centrat pe orizontală */
+    letter-spacing: 0.5px; /* Spațiere fină între litere */
+}
+
+/* Rama exterioară gri deschis din jurul imaginii tancului */
+.rama-placeholder-tanc {
+    background-color: #d9d9d9; /* Culoarea gri deschis a ramei */
+    padding: 14px; /* Grosimea ramei */
+    border-radius: 8px; /* Colțurile rotunjite ale ramei */
+    width: 100%; /* Ocupă lățimea disponibilă */
+    max-width: 440px; /* Lățimea maximă a ramei */
+    margin-bottom: 28px; /* Spațiul de sub rama imaginii */
+}
+
+/* Cutia interioară gri închis pentru placeholder sau imaginea tancului */
+.cutie-placeholder-tanc {
+    position: relative; /* Permite suprapunerea imaginii peste textul placeholder */
+    width: 100%; /* Lățime completă în interiorul ramei */
+    height: 225px; /* Înălțimea fixă a zonei de imagine */
+    background-color: #2b2d30; /* Culoarea gri închis din designul Figma */
+    border-radius: 6px; /* Colțurile rotunjite ale cutiei interioare */
+    display: flex; /* Centrează textul placeholder */
+    align-items: center; /* Centrare verticală */
+    justify-content: center; /* Centrare orizontală */
+    overflow: hidden; /* Ascunde marginile imaginii care depășesc colțurile rotunjite */
+}
+
+/* Textul >IMG TANK HERE< vizibil când nu este pusă încă poza */
+.text-placeholder-tanc {
+    color: #ffffff; /* Text alb */
+    font-size: 20px; /* Mărimea textului placeholder */
+    font-weight: bold; /* Text îngroșat */
+    letter-spacing: 0.6px; /* Spațiere între litere */
+    text-align: center; /* Centrat */
+    padding: 10px; /* Spațiu interior */
+}
+
+/* Imaginea tancului (când completezi src="...") */
+.poza-tanc-upload {
+    position: absolute; /* Se așază peste întreaga cutie interioară */
+    inset: 0; /* Lipește imaginea de toate cele 4 laturi */
+    width: 100%; /* Lățime 100% */
+    height: 100%; /* Înălțime 100% */
+    object-fit: cover; /* Încadrează poza fără să o deformeze */
+    display: block; /* Afișare tip bloc */
+}
+
+/* Ascunde tag-ul <img> cât timp src="" este gol, ca să se vadă doar >IMG TANK HERE< */
+.poza-tanc-upload[src=""] {
+    display: none;
+}
+
+/* Subtitlurile >INFORMAȚIE ISTORICĂ< și >CARACTERISTICI< */
+.subtitlu-detalii {
+    font-size: 19px; /* Mărimea subtitlurilor */
+    font-weight: bold; /* Text îngroșat */
+    margin-top: 6px; /* Mic spațiu sus */
+    margin-bottom: 18px; /* Spațiul de sub subtitlu */
+    text-align: center; /* Centrat pe orizontală */
+    letter-spacing: 0.5px; /* Spațiere fină între litere */
+}
+
+/* Paragraful de informație istorică */
+.text-istoric {
+    max-width: 560px; /* Lățimea maximă a blocului de text istoric */
+    text-align: center; /* Text aliniat pe centru, ca în Figma */
+    font-size: 14px; /* Mărimea fontului */
+    line-height: 1.55; /* Distanța dintre rânduri */
+    margin-bottom: 30px; /* Spațiul dintre textul istoric și >CARACTERISTICI< */
+    color: #e6e6e6; /* Alb ușor temperat pentru citire confortabilă */
+}
+
+/* Fiecare casetă din cele 3 categorii de caracteristici */
+.caseta-caracteristica {
+    width: 100%; /* Ocupă lățimea disponibilă */
+    max-width: 560px; /* Lățimea maximă a casetei */
+    min-height: 145px; /* Înălțime minimă ca să păstreze proporțiile din Figma */
+    background-color: #36393f; /* Fundalul gri mediu al casetei */
+    border-radius: 4px; /* Colțuri ușor rotunjite */
+    padding: 14px 18px; /* Spațiul interior al casetei */
+    margin-bottom: 22px; /* Spațiul dintre casete */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25); /* Umbră subtilă */
+}
+
+.caseta-caracteristica:last-child {
+    margin-bottom: 0; /* Elimină spațiul de sub ultima casetă */
+}
+
+/* Bara de titlu din interiorul fiecărei casete (>Capacitatea..., >Mobilitate, >Armament) */
+.caseta-caracteristica h5 {
+    font-size: 14px; /* Mărimea titlului casetei */
+    font-weight: bold; /* Text îngroșat */
+    color: #ffffff; /* Text alb */
+    margin-bottom: 12px; /* Spațiul dintre titlu și lista de statistici */
+    padding-bottom: 8px; /* Spațiu până la linia despărțitoare */
+    border-bottom: 1px solid #4c5058; /* Linia orizontală de sub titlul casetei */
+}
+
+/* Lista de caracteristici din interiorul casetei */
+.caseta-caracteristica ul {
+    list-style: none; /* Elimină bulinele implicite ale listei */
+}
+
+.caseta-caracteristica li {
+    display: flex; /* Așază denumirea statisticii în stânga și valoarea în dreapta */
+    justify-content: space-between; /* Împinge eticheta la stânga și valoarea la dreapta */
+    gap: 15px; /* Spațiu minim între textul din stânga și cel din dreapta */
+    padding: 6px 0; /* Spațiu sus/jos pentru fiecare rând */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08); /* Linie fină între rânduri */
+    font-size: 13px; /* Mărimea fontului pentru statistici */
+}
+
+.caseta-caracteristica li:last-child {
+    border-bottom: none; /* Elimină linia de sub ultimul rând */
+}
+
+.caseta-caracteristica li span:first-child {
+    color: #cccccc; /* Culoarea etichetei din stânga */
+}
+
+.caseta-caracteristica li span:last-child {
+    color: #ffffff; /* Culoarea valorii din dreapta */
+    font-weight: bold; /* Valoarea este îngroșată */
+    text-align: right; /* Aliniere la dreapta */
+}
+
+/* =====================================================================
+   3. FOOTER - Bara gri deschis de jos
+   ===================================================================== */
+.footer-box {
+    max-width: 850px; /* Aceeași lățime maximă ca dreptunghiul principal */
+    margin: 0 auto; /* Centrează footer-ul pe orizontală */
+    background-color: #d9d9d9; /* Culoarea gri deschis a footer-ului */
+    color: #111111; /* Culoarea textului de copyright */
+    text-align: center; /* Centrează textul din footer */
+    padding: 12px 20px; /* Spațiul interior al footer-ului */
+    border-radius: 8px; /* Colțurile rotunjite ale footer-ului */
+    font-size: 14px; /* Mărimea textului din footer */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5); /* Umbră sub footer */
+}

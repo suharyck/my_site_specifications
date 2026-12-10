@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <!-- Setează codarea caracterelor pentru diacriticele românești -->
+    <meta charset="UTF-8">
+    <!-- Definește scara inițială a paginii în browser -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Titlul afișat în fila browserului -->
+    <title>Pagina Principală - Tehnica Militară Suedeză</title>
+    <!-- Leagă pagina HTML de fișierul extern CSS (unde este setat și background-ul) -->
+    <link rel="stylesheet" href="style_indx.css">
+</head>
+<body>
+
+    <!-- =====================================================================
+         1. HEADER - Chenarul gri deschis de sus cu Logo și Titlu
+         Click pe el readuce utilizatorul pe pagina principală (index.html)
+         ===================================================================== -->
+    <header class="header-container">
+        <!-- Link către pagina principală -->
+        <a href="index.html" class="logo-link" title="Înapoi la pagina principală">
+            <!-- Placeholder logo: pune aici numele imaginii tale cu stema (ex: logo.png) -->
+            <img src="../Specificatii tehnica militara suedeza WT/imagini/logo.png" alt="Logo Trei Coroane" class="logo-img">
+            <!-- Containerul cu titlul principal și subtitlul din header -->
+            <div class="titlu-site">
+                <!-- Titlul principal al site-ului -->
+                <h1>TEHNICA MILITARĂ SUEDEZĂ</h1>
+                <!-- Numele jocului de sub titlu -->
+                <span>WAR THUNDER</span>
+            </div>
+        </a>
+    </header>
+
+    <!-- =====================================================================
+         2. CONȚINUTUL PRINCIPAL - Dreptunghiul mare gri închis
+         Acesta se mișcă pe verticală la scroll peste fundalul fix
+         ===================================================================== -->
+    <main class="main-box">
+
+        <!-- Chenarul gri deschis cu butoanele de navigare aliniate simetric -->
+        <nav class="nav-box">
+            <!-- Rândul 1: Butonul de sus, centrat exact pe coloana din mijloc -->
+            <a class="nav-btn btn-sus">Perioade Istorice</a>
+
+            <!-- Rândul 2: Cele 3 perioade istorice pe 3 coloane egale -->
+            <a href="../Specificatii tehnica militara suedeza WT/Pagini/WW2.html" class="nav-btn btn-stanga">WW2</a>
+            <a href="../Specificatii tehnica militara suedeza WT/Pagini/razboiul_rece.html" class="nav-btn btn-mijloc">Războiul Rece</a>
+            <a href="../Specificatii tehnica militara suedeza WT/Pagini/modern.html" class="nav-btn btn-dreapta">Perioada Moderna</a>
+
+            <!-- Rândul 3: Butonul de jos, centrat exact pe coloana din mijloc -->
+            <a href="../Specificatii tehnica militara suedeza WT/Pagini/bonus.html" class="nav-btn btn-jos">Bonus!</a>
+        </nav>
+
+        <!-- Subtitlul secțiunii principale -->
+        <h2 class="subtitlu-sectiune">&gt; Inginerie nordică pe câmpul de luptă</h2>
+
+        <!-- Grila cu două coloane din conținutul principal -->
+        <section class="continut-grid">
+
+            <!-- Coloana din stânga: prima poză de tanc + blocul ! ATENȚIE ! -->
+            <div class="coloana-stanga">
+                <!-- Rama gri deschis din jurul primei imagini -->
+                <div class="rama-imagine">
+                    <!-- Placeholder tanc 1: pune aici numele imaginii primului tanc (ex: strv-103.jpg) -->
+                    <img src="../Specificatii tehnica militara suedeza WT/imagini/STRV-103.jpg" alt="Placeholder Tanc Strv 103" class="poza-tanc">
+                </div>
+
+                <!-- Blocul de avertizare de sub prima imagine -->
+                <div class="atentie-box">
+                    <!-- Titlul avertismentului -->
+                    <h3>! ATENȚIE !</h3>
+                    <!-- Textul avertismentului și link-ul către wiki -->
+                    <p>
+                        Informatia din acest site poate fi innacurata.<br>
+                        Multe statistici vor fi luate de pe site-ul:<br>
+                        <a href="https://wiki.warthunder.com/" target="_blank">https://wiki.warthunder.com/</a>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Coloana din dreapta: textul descriptiv + a doua poză de tanc -->
+            <div class="coloana-dreapta">
+                <!-- Paragraful descriptiv din dreapta sus -->
+                <p class="text-descriere">
+                    De la primele blindate ușoare până la tancurile moderne cu autoloader, Suedia
+                    oferă o linie tehnologică unică și surprinzător de versatilă. Alege o perioadă istorică de mai
+                    jos pentru a explora vehiculele, pentru a afla informații și caracteristici suplimentare
+                </p>
+
+                <!-- Rama gri deschis din jurul celei de-a doua imagini -->
+                <div class="rama-imagine">
+                    <!-- Placeholder tanc 2: pune aici numele imaginii celui de-al doilea tanc (ex: strv-74.jpg) -->
+                    <img src="../Specificatii tehnica militara suedeza WT/imagini/STRV_74.jpg" alt="Placeholder Tanc Strv 74" class="poza-tanc">
+                </div>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- =====================================================================
+         3. FOOTER - Bara gri deschis de jos cu textul de copyright
+         ===================================================================== -->
+    <footer class="footer-box">
+        <!-- Textul de copyright -->
+        <p>© 2026 Proiect Web - Tehnica Militară Suedeză. Toate drepturile rezervate.</p>
+    </footer>
+
+</body>
+</html>

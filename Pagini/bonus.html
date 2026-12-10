@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    <!-- Setează codarea caracterelor pentru diacriticele românești -->
+    <meta charset="UTF-8">
+    <!-- Definește scara inițială a paginii în browser -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Titlul afișat în fila browserului -->
+    <title>Bonus! - Proiectul Kranvagn (Strv KRV)</title>
+    <!-- Legătura către fișierul principal CSS (unde este setat și background-ul fix) -->
+    <link rel="stylesheet" href="../style_indx.css">
+</head>
+
+<body>
+
+    <!-- =====================================================================
+         1. HEADER - Click pe logo/titlu te întoarce la pagina principală (index.html)
+         Nu există bară de navigare pe această pagină
+         ===================================================================== -->
+    <header class="header-container">
+        <!-- Link către pagina principală -->
+        <a href="../index.html" class="logo-link" title="Înapoi la pagina principală">
+            <!-- Placeholder logo: pune aici numele imaginii tale cu stema (ex: logo.png) -->
+            <img src="../imagini/logo.png" alt="Logo Trei Coroane" class="logo-img">
+            <!-- Containerul cu titlul principal și subtitlul din header -->
+            <div class="titlu-site">
+                <!-- Titlul principal al site-ului -->
+                <h1>TEHNICA MILITARĂ SUEDEZĂ</h1>
+                <!-- Numele jocului de sub titlu -->
+                <span>WAR THUNDER</span>
+            </div>
+        </a>
+    </header>
+
+    <!-- =====================================================================
+         2. CONȚINUTUL PRINCIPAL - Dreptunghiul gri închis care se mișcă la scroll
+         ===================================================================== -->
+    <main class="main-box">
+
+        <!-- Bannerul gri deschis cu titlul paginii Bonus -->
+        <div class="banner-perioada">
+            <h2>&gt; BONUS! — PROIECT EXPERIMENTAL &lt;</h2>
+        </div>
+
+        <!-- =================================================================
+             VEHICUL BONUS: Strv KRV (Kranvagn / Proiectul EMIL III)
+             ================================================================= -->
+        <article class="card-tanc">
+            <!-- Numele proiectului -->
+            <h3 class="nume-tanc">&gt; Strv KRV (Kranvagn / Proiectul EMIL) &lt;</h3>
+
+            <!-- Rama gri deschis cu placeholder >IMG TANK HERE< -->
+            <div class="rama-placeholder-tanc">
+                <div class="cutie-placeholder-tanc">
+                    <!-- Placeholder imagine Kranvagn: când adaugi poza, completează src="..." -->
+                    <img src="../imagini/KRANVAGN.png" alt="" class="poza-tanc-upload">
+                    <span class="text-placeholder-tanc">&gt;IMG TANK HERE&lt;</span>
+                </div>
+            </div>
+
+            <!-- Informație istorică -->
+            <h4 class="subtitlu-detalii">&gt;INFORMAȚIE ISTORICĂ&lt;</h4>
+            <p class="text-istoric">
+                Stridsvagn KRV — nume de cod „Kranvagn” („macara autopropulsată”, ales pentru păstrarea
+                secretului) — a fost un proiect secret suedez din anii 1950 (dezvoltat din seria EMIL de către
+                Landsverk, Bofors și Volvo) pentru a contracara tancurile grele sovietice precum IS-3.
+                Vehiculul combina un șasiu cu profil jos inspirat de IS-7 și o turelă oscilantă cu încărcător
+                automat, asemănătoare conceptului francez AMX-50. Au fost construite și testate două șasiuri
+                în 1956–1957 (cu machetă de turelă), însă proiectul a fost anulat din cauza costurilor și a
+                achiziției tancurilor britanice Centurion; șasiurile au servit ulterior la dezvoltarea
+                tunului autopropulsat Akv 151 (Bkan 1) și a celebrului Strv 103.
+            </p>
+
+            <!-- Caracteristici proiectate împărțite în cele 3 casete -->
+            <h4 class="subtitlu-detalii">&gt;CARACTERISTICI POSIBILE (SPECIFICAȚII PROIECTATE)&lt;</h4>
+
+            <!-- Caseta 1: Capacitatea de supraviețuire și armură -->
+            <div class="caseta-caracteristica">
+                <h5>&gt;Capacitatea de supraviețuire și armură</h5>
+                <ul>
+                    <li><span>Clasă / Producător:</span> <span>Tanc greu (Heavy tank) / Landsverk &amp; Bofors (EMIL
+                            III)</span></li>
+                    <li><span>Blindaj Șasiu (Față / Lateral / Spate):</span> <span>95–145 mm înclinat (~224–235 mm
+                            efectiv) / 40 / 30 mm</span></li>
+                    <li><span>Blindaj Turelă oscilantă (Față / Lateral / Spate):</span> <span>170 mm la 40°–44°
+                            (~244–264 mm efectiv) / 70 / 30 mm</span></li>
+                    <li><span>Echipaj:</span> <span>3 membri (comandant, trăgător în turela oscilantă, mecanic
+                            conductor)</span></li>
+                </ul>
+            </div>
+
+            <!-- Caseta 2: Mobilitate -->
+            <div class="caseta-caracteristica">
+                <h5>&gt;Mobilitate</h5>
+                <ul>
+                    <li><span>Viteză maximă estimată:</span> <span>~60 km/h pe șosea</span></li>
+                    <li><span>Motor proiectat:</span> <span>SFA F12 (licență Continental AV-1790, 12 cilindri) — 810
+                            CP</span></li>
+                    <li><span>Greutate estimată (EMIL III / KRV):</span> <span>41,8 – 45 tone</span></li>
+                    <li><span>Raport putere / greutate:</span> <span>~18,0 – 19,4 CP/t (presiune redusă pe sol)</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Caseta 3: Armament -->
+            <div class="caseta-caracteristica">
+                <h5>&gt;Armament</h5>
+                <ul>
+                    <li><span>Opțiuni tun principal (turelă oscilantă):</span> <span>120 mm L/40 ghintuit sau 150 mm
+                            L/40 cu țeavă lisă (rezervă: 105 mm L/67)</span></li>
+                    <li><span>Sistem de alimentare:</span> <span>Autoloader cu două tambure (8–12 proiectile/tambur,
+                            24–32 total, cadență 30–40 lov./min)</span></li>
+                    <li><span>Unghiuri elevație / depresie tun:</span> <span>-14° / +10° (până la +15° pe variantele
+                            inițiale EMIL)</span></li>
+                    <li><span>Armament secundar:</span> <span>2 × mitraliere coaxiale 8 mm ksp m/39</span></li>
+                </ul>
+            </div>
+        </article>
+
+    </main>
+
+    <!-- =====================================================================
+         3. FOOTER - Bara gri deschis de jos
+         ===================================================================== -->
+    <footer class="footer-box">
+        <!-- Textul de copyright -->
+        <p>© 2026 Proiect Web - Tehnica Militară Suedeză. Toate drepturile rezervate.</p>
+    </footer>
+
+</body>
+
+</html>
